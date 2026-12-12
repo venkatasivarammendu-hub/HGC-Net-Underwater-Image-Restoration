@@ -4,6 +4,8 @@ Official code for *"A hierarchical network combining spatially constrained trans
 
 Mendu Venkata Siva Ram, Banavath Balu Naik, Tirumalasetti Supraja, Kankanala Srinivas (VIT-AP University)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25126684.svg)](https://doi.org/10.5281/zenodo.25126684)
+
 ![Architecture](assets/architecture.png)
 
 ## Highlights

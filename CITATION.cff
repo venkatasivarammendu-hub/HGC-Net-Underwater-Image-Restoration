@@ -3,6 +3,7 @@ message: "If you use this code, please cite the paper."
 title: "A hierarchical network combining spatially constrained transposed attention and gated residual refinement for underwater image restoration"
 type: software
 license: MIT
+doi: 10.5281/zenodo.25126684
 authors:
   - given-names: "Mendu Venkata"
     family-names: "Siva Ram"
