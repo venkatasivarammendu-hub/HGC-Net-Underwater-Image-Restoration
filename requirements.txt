@@ -1,0 +1,11 @@
+torch>=2.3
+torchvision>=0.18
+einops
+numpy
+pillow
+scikit-image
+
+# optional: LPIPS, FSIM, MACs profiling
+lpips
+piq
+thop

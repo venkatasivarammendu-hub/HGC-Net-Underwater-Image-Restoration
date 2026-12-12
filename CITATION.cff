@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "A hierarchical network combining spatially constrained transposed attention and gated residual refinement for underwater image restoration"
+type: software
+authors:
+  - given-names: "Mendu Venkata"
+    family-names: "Siva Ram"
+  - given-names: "Banavath Balu"
+    family-names: "Naik"
+  - given-names: "Tirumalasetti"
+    family-names: "Supraja"
+  - given-names: "Kankanala"
+    family-names: "Srinivas"
+repository-code: "https://github.com/venkatasivarammendu-hub/HGC-Net-Underwater-Image-Restoration"

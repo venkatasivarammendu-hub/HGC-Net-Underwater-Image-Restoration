@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+data/
+runs/
+restored/
+results/uieb_test/
+last.pth
+.DS_Store

@@ -1,0 +1,26 @@
+{
+  "dim": 48,
+  "depths": [
+    2,
+    3,
+    3
+  ],
+  "heads": [
+    1,
+    2,
+    4
+  ],
+  "attn_kernel": 3,
+  "expansion": 2.66,
+  "epochs": 200,
+  "batch_size": 4,
+  "lr": 0.0001,
+  "min_lr": 1e-06,
+  "weight_decay": 0.0001,
+  "patch_size": 256,
+  "edge_weight": 0.05,
+  "fft_weight": 0.01,
+  "val_fraction": 0.1,
+  "seed": 2026,
+  "device": "cuda"
+}
