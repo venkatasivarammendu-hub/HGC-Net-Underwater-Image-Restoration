@@ -119,6 +119,10 @@ train.py  test.py  infer.py  benchmark.py
 
 See [`CITATION.cff`](CITATION.cff).
 
+## License
+
+Released under the [MIT License](LICENSE).
+
 ## Acknowledgements
 
 We thank the authors of [UIEB](https://li-chongyi.github.io/proj_benchmark.html) and [EUVP](https://irvlab.cs.umn.edu/resources/euvp-dataset). Dataset images remain subject to their original terms.
